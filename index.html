@@ -433,10 +433,10 @@
           </div>
         </div>
         <div class="stat-grid reveal">
-          <div class="stat-card"><div class="stat-num">5</div><div class="stat-label">Projects shipped</div></div>
-          <div class="stat-card"><div class="stat-num">6</div><div class="stat-label">Certifications &amp; achievements</div></div>
+          <div class="stat-card"><div class="stat-num">8</div><div class="stat-label">Projects shipped</div></div>
+          <div class="stat-card"><div class="stat-num">8</div><div class="stat-label">Certifications &amp; achievements</div></div>
           <div class="stat-card"><div class="stat-num">2+</div><div class="stat-label">Years learning to build</div></div>
-          <div class="stat-card"><div class="stat-num">1</div><div class="stat-label">Hackathon project shipped</div></div>
+          <div class="stat-card"><div class="stat-num">2</div><div class="stat-label">Research papers accepted</div></div>
         </div>
       </div>
     </div>
@@ -456,19 +456,19 @@
               <div class="t-when">2023 – 2027</div>
               <div class="t-title">B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</div>
               <div class="t-sub">United College of Engineering and Research, Prayagraj</div>
-              <div class="t-score">80.8% · CGPA 8.13</div>
+              <div class="t-score">79.45% · CGPA 7.95</div>
             </div>
             <div class="t-item">
               <div class="t-when">2023</div>
               <div class="t-title">12th Standard — ISC</div>
               <div class="t-sub">St. Mary's Convent Inter College, Prayagraj</div>
-              <div class="t-score">83.8%</div>
+              <div class="t-score">82.5%</div>
             </div>
             <div class="t-item">
               <div class="t-when">2021</div>
               <div class="t-title">10th Standard — ICSE</div>
               <div class="t-sub">St. Mary's Convent Inter College, Prayagraj</div>
-              <div class="t-score">91.0%</div>
+              <div class="t-score">91.2%</div>
             </div>
           </div>
         </div>
@@ -543,8 +543,45 @@
     <div class="wrap">
       <div class="eyebrow"><span class="node-dot"></span>Selected work</div>
       <h2 class="section-title reveal">Projects I've built</h2>
-      <p class="section-lede reveal">Five things I've designed and shipped — from AI agents to a fraud-detection prototype.</p>
+      <p class="section-lede reveal">Eight things I've designed and shipped — from research-backed health and disaster AI to agents, fraud detection and full-stack apps.</p>
       <div class="proj-grid">
+
+        <div class="proj-card feature reveal">
+          <div class="proj-tag">Major Project · Research</div>
+          <div class="proj-title">HealthTwin AI</div>
+          <p class="proj-desc">A personal health digital twin that estimates risk for five conditions (diabetes, hypertension, heart disease, obesity, stress), explains every prediction with SHAP, and forecasts trajectories with Monte Carlo simulation. Includes an ASHA-worker screening mode. Built with a four-member team; the research paper is accepted at ICDISS 2026.</p>
+          <div class="proj-stack"><span class="chip">XGBoost</span><span class="chip">SHAP</span><span class="chip">Monte Carlo</span><span class="chip">FastAPI</span><span class="chip">MongoDB</span><span class="chip">React</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/ramshaa01/healthtwin-ai" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+              Code
+            </a>
+            <a href="https://healthtwin-ai-eight.vercel.app" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 5h5v5M19 5l-9 9M9 5H5v14h14v-4"/></svg>
+              Live demo
+            </a>
+          </div>
+        </div>
+
+        <div class="proj-card reveal">
+          <div class="proj-tag">Disaster Tech · Research</div>
+          <div class="proj-title">Trinetra</div>
+          <p class="proj-desc">An India-focused multi-hazard early-warning platform that classifies flood, cyclone, landslide, earthquake and drought risk from weather and seismic signals, with NDMA-aligned alert levels. I led a five-member team; the paper is accepted at ANTIC-2026 (IIIT Lucknow).</p>
+          <div class="proj-stack"><span class="chip">Random Forest</span><span class="chip">Gradient Boosting</span><span class="chip">FastAPI</span><span class="chip">React</span><span class="chip">Vite</span></div>
+        </div>
+
+        <div class="proj-card reveal">
+          <div class="proj-tag">Computer Vision · Solo</div>
+          <div class="proj-title">AI-Generated Face Detector</div>
+          <p class="proj-desc">A solo 40-day project that tells real faces from StyleGAN2-generated ones using EfficientNet-B0 with FFT frequency fusion and Grad-CAM explanations: 84.3% accuracy and 0.93 ROC-AUC across three seeds. Failure on unseen generators (StyleGAN3) is tested and documented, not hidden.</p>
+          <div class="proj-stack"><span class="chip">EfficientNet-B0</span><span class="chip">Grad-CAM</span><span class="chip">FastAPI</span><span class="chip">React</span><span class="chip">CI</span></div>
+          <div class="proj-links">
+            <a href="https://github.com/ramshaa01/deepfake-detector" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+              Code
+            </a>
+          </div>
+        </div>
 
         <div class="proj-card feature reveal">
           <div class="proj-tag">AI Agent · RAG</div>
@@ -585,8 +622,8 @@
         <div class="proj-card reveal">
           <div class="proj-tag">Hackathon · IIT Hyderabad</div>
           <div class="proj-title">SmartShield AI</div>
-          <p class="proj-desc">A real-time UPI fraud detection system built for the IIT Hyderabad hackathon, flagging anomalies as transactions stream in.</p>
-          <div class="proj-stack"><span class="chip">React</span><span class="chip">GraphSAGE GNN</span><span class="chip">XGBoost</span><span class="chip">SHAP</span></div>
+          <p class="proj-desc">A UPI fraud-detection dashboard that scores each transaction on a four-factor risk model (transaction, QR, network, device), with a mule-network graph and feature-impact charts. Grew out of an IIT Hyderabad hackathon idea.</p>
+          <div class="proj-stack"><span class="chip">React</span><span class="chip">Claude API</span><span class="chip">Express</span><span class="chip">Weighted Risk Model</span></div>
           <div class="proj-links">
             <a href="https://github.com/ramshaa01/smartshield-ai" target="_blank" rel="noopener">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 016 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
@@ -644,6 +681,8 @@
       <h2 class="section-title reveal">Certifications &amp; achievements</h2>
       <p class="section-lede reveal">Programs, internships, and events that have shaped how I learn and build.</p>
       <div class="cert-list reveal">
+        <div class="cert-item"><span class="cert-tag">Publication</span><span class="cert-name">First author — Trinetra paper accepted at ANTIC-2026, IIIT Lucknow</span></div>
+        <div class="cert-item"><span class="cert-tag">Publication</span><span class="cert-name">Second author — HealthTwin AI paper accepted at ICDISS 2026, MRIIRS Faridabad</span></div>
         <div class="cert-item"><span class="cert-tag">Leadership</span><span class="cert-name">Organizer — ENIGMA XII 2025 (Fashion Show)</span></div>
         <div class="cert-item"><span class="cert-tag">Training</span><span class="cert-name">Data Science &amp; Analytics — Techkriti, IIT Kanpur</span></div>
         <div class="cert-item"><span class="cert-tag">Hackathons</span><span class="cert-name">Participation — Hackathons &amp; Tech Events (Uhack 4.0)</span></div>
